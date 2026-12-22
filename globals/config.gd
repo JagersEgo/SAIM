@@ -87,6 +87,13 @@ const SETTINGS := [
 		"default": true,
 	},
 	{
+		"section": "video",
+		"key": "fov",
+		"prop": "fov",
+		"type": "float",
+		"default": 103.0,
+	},
+	{
 		"section": "input",
 		"key": "sensitivity",
 		"prop": "sensitivity",
@@ -118,6 +125,10 @@ var fullscreen_width: int
 var fullscreen_height: int
 var render_scale: float 
 var show_fps: bool
+
+# Horizontal field of view, in degrees. Matches the convention used by
+# Overwatch and other shooters, where 103 is the horizontal FOV.
+var fov: float
 
 var master_volume: float
 
