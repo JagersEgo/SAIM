@@ -61,6 +61,8 @@ The current config files are:
 
 `config.ini` - The core game configuration
 
+For horizontal field of view, set `fov` under `[video]` in `config.ini`: degrees from 10 to 170, `103` by default (the same framing as Overwatch's horizontal 103). Out-of-range values are clamped with an in-game warning. Restart SAIM after editing.
+
 `hitmarker.ini` - The configuration for the on-hit/kill effects
 
 `crosshair.ini` - For the static crosshair
